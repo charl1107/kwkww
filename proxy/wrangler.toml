@@ -1,0 +1,6 @@
+name = "manga-proxy"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+CACHE_TTL_SECONDS = "300"

@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-manga-base: #0f0f11;
+  --color-manga-surface: #1a1a1e;
+  --color-manga-border: #2a2a2e;
+  --color-manga-text: #e4e4e7;
+  --color-manga-muted: #a1a1aa;
+  --color-manga-accent: #22c55e;
+}
+
+body {
+  background-color: var(--color-manga-base);
+  color: var(--color-manga-text);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-manga-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-manga-border);
+  border-radius: 3px;
+}
+
+/* Manga reader fit modes */
+.reader-fit-height {
+  height: 100vh;
+  width: auto;
+  object-fit: none;
+}
+.reader-fit-width {
+  width: 100%;
+  height: auto;
+}

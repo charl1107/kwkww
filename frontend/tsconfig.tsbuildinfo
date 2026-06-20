@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/mangacard.tsx","./src/components/navbar.tsx","./src/components/sourceselector.tsx","./src/lib/api.ts","./src/lib/proxy.ts","./src/pages/homepage.tsx","./src/pages/mangadetail.tsx","./src/pages/readerpage.tsx","./src/pages/searchpage.tsx","./src/store/mangastore.ts"],"version":"5.9.3"}
