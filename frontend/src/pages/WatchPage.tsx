@@ -146,14 +146,20 @@ export function WatchPage() {
         </div>
 
         {videoUrl ? (
-          <div className="relative w-full overflow-hidden rounded-lg border border-zinc-700 bg-black">
-            <iframe
-              src={videoUrl}
-              className="h-[60vh] w-full"
-              allowFullScreen
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              title={episodeTitle}
-            />
+          <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-zinc-700 bg-black">
+            {videoUrl.match(/\.(mp4|m3u8|webm|ogg)$/i) ? (
+              <video className="h-full w-full" controls crossOrigin="anonymous" src={videoUrl}>
+                <track kind="captions" />
+              </video>
+            ) : (
+              <iframe
+                src={videoUrl}
+                className="h-full w-full"
+                allowFullScreen
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                title={episodeTitle}
+              />
+            )}
           </div>
         ) : (
           <div className="flex h-64 items-center justify-center rounded-lg border border-zinc-700 bg-zinc-900 text-zinc-500">
